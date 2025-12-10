@@ -1,0 +1,13 @@
+.navbar{
+    display:flex;
+    justify-content: space-around;
+    font-size: large;
+    background-color: mediumpurple;
+}
+.navbar a:hover{
+    color:rgb(242, 10, 246);
+}
+.navbar li{
+    list-style-type: style none;
+    padding: 20px;
+}
